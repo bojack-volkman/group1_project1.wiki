@@ -1,1 +1,1 @@
-Sup homies. This is a test of the wiki interface. The OSU repository has pages that I can't edit. I don't have permission to edit the main, so let's see if thi works.
+Sup homies. This is a test of the wiki interface. The OSU repository has pages that I can't edit. I don't have permission to edit the main, so let's see if this works.
