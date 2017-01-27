@@ -16,3 +16,5 @@ E – Estimable
 S – Small
 
 T – Testable
+
+[testing commits using wiki. bear with me fellas]
